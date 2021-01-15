@@ -1,4 +1,3 @@
-# Custom Commands
 Here, we will be describing the functionalities of some features customized towards the SCE Discord server
 
 ## Study Channels
