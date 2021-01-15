@@ -20,6 +20,7 @@ The purpose of threads is to allow people to organize their messages in a neater
 ### Usage
 1. `s!thread` - view all threads, view active threads, or create a new thread. Calling `s!thread` without any parameters gives an overview of how to use it
 
-##### Non-prefix
+#### Non-prefix
+`s!thread` without any parameters will give an overview of how to use it.
 1. To view a thread, use the format `|<ThreadID>|`. `ThreadID` can be anywhere from 4 to 13 digits. If there are multiple threads that start with the given `ThreadID`, all of them will be shown and the user will be able to choose which thread to view.
 1. To add to a thread, use the format `|<ThreadID>| <Message>`. This works pretty much the same as viewing a thread. The only difference is that choosing the thread would add to it rather than view it. 
