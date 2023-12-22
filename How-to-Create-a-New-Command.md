@@ -34,9 +34,11 @@ lets fill out the `execute` function with some code to square a value from the u
 
 
 it works!
+
+
 ![image](https://github.com/SCE-Development/SCE-discord-bot/assets/36345325/9583a3d3-e24f-4e4f-901a-14f3515caff6)
 
-
+## Challenge Time
 can you try adding the below functionality:
 1. ensuring a user sent a value to square
 1. ensuring the value sent is a number
